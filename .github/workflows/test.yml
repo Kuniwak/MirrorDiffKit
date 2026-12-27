@@ -15,14 +15,14 @@ jobs:
 
     steps:
       - name: checkout
-        uses: actions/checkout@v4.1.6
+        uses: actions/checkout@v7.0.1
 
       - name: setup swift
-        uses: swift-actions/setup-swift@v2.0.0
+        uses: swift-actions/setup-swift@v2.4.0
         with:
           swift-version: '5.10'
 
-      - uses: actions/cache@v4.3.0
+      - uses: actions/cache@v6.1.0
         with:
           path: .build
           key: linux-spm-${{ hashfiles('**/Package.resolved') }}
@@ -52,16 +52,16 @@ jobs:
 
     steps:
       - name: checkout
-        uses: actions/checkout@v4.1.6
+        uses: actions/checkout@v7.0.1
         with:
           submodules: recursive
 
       - name: setup swift
-        uses: swift-actions/setup-swift@v2.0.0
+        uses: swift-actions/setup-swift@v2.4.0
         with:
           swift-version: '5.10'
 
-      - uses: actions/cache@v4.3.0
+      - uses: actions/cache@v6.1.0
         with:
           path: .build
           key: macos-spm-${{ hashfiles('**/Package.resolved') }}
@@ -69,14 +69,14 @@ jobs:
             macos-spm-
 
       - name: Setup jq
-        uses: dcarbone/install-jq-action@v2.1.0
+        uses: dcarbone/install-jq-action@v4.0.1
 
       - name: Run tests
         run: |
           make "test-${{ matrix.os }}"
 
       - name: Upload Logs
-        uses: actions/upload-artifact@v4.3.3
+        uses: actions/upload-artifact@v7.0.2
         if: always() && matrix.os != 'macos'
         with:
           name: "test-${{ matrix.os }}-logs"
@@ -85,7 +85,7 @@ jobs:
             build/reports/junit-*.xml
 
       - name: Publish Test Report
-        uses: mikepenz/action-junit-report@v4.2.1
+        uses: mikepenz/action-junit-report@v6.7.1
         if: always() && matrix.os != 'macos'
         with:
           report_paths: |

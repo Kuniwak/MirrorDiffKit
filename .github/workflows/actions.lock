@@ -4,48 +4,48 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/actionlint.yml':
-        - 'actions/checkout@v4.1.6'
-        - 'reviewdog/action-actionlint@v1.46.0'
+        - 'actions/checkout@v7.0.1'
+        - 'reviewdog/action-actionlint@v1.85.3'
     '.github/workflows/test.yml':
-        - 'actions/cache@v4.3.0'
-        - 'actions/checkout@v4.1.6'
-        - 'actions/upload-artifact@v4.3.3'
-        - 'dcarbone/install-jq-action@v2.1.0'
-        - 'mikepenz/action-junit-report@v4.2.1'
-        - 'swift-actions/setup-swift@v2.0.0'
+        - 'actions/cache@v6.1.0'
+        - 'actions/checkout@v7.0.1'
+        - 'actions/upload-artifact@v7.0.2'
+        - 'dcarbone/install-jq-action@v4.0.1'
+        - 'mikepenz/action-junit-report@v6.7.1'
+        - 'swift-actions/setup-swift@v2.4.0'
 dependencies:
-    'actions/cache@v4.3.0':
-        ref: 'v4.3.0'
-        commit: 'sha1-0057852bfaa89a56745cba8c7296529d2fc39830'
+    'actions/cache@v6.1.0':
+        ref: 'v6.1.0'
+        commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         owner_id: 44036562
         repo_id: 215566462
-    'actions/checkout@v4.1.6':
-        ref: 'v4.1.6'
-        commit: 'sha1-a5ac7e51b41094c92402da3b24376905380afc29'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/upload-artifact@v4.3.3':
-        ref: 'v4.3.3'
-        commit: 'sha1-65462800fd760344b1a7b4382951275a0abb4808'
+    'actions/upload-artifact@v7.0.2':
+        ref: 'v7.0.2'
+        commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'dcarbone/install-jq-action@v2.1.0':
-        ref: 'v2.1.0'
-        commit: 'sha1-8867ddb4788346d7c22b72ea2e2ffe4d514c7bcb'
+    'dcarbone/install-jq-action@v4.0.1':
+        ref: 'v4.0.1'
+        commit: 'sha1-4fcb5062d7ce9bc4382d1a352d19ba3ba2c317c1'
         owner_id: 1392439
         repo_id: 553592661
-    'mikepenz/action-junit-report@v4.2.1':
-        ref: 'v4.2.1'
-        commit: 'sha1-9379f0ccddcab154835d4e2487555ee79614fe95'
+    'mikepenz/action-junit-report@v6.7.1':
+        ref: 'v6.7.1'
+        commit: 'sha1-a16be3a69023e9bd7e748ede768b3282ea7b30ce'
         owner_id: 1476232
         repo_id: 330384746
-    'reviewdog/action-actionlint@v1.46.0':
-        ref: 'v1.46.0'
-        commit: 'sha1-89a03f6ba8c0a9fd238e82c075ffb34b86e40291'
+    'reviewdog/action-actionlint@v1.85.3':
+        ref: 'v1.85.3'
+        commit: 'sha1-d45c560fb3782db3d1dfa463ee1922f9ece3efa5'
         owner_id: 48765237
         repo_id: 385059686
-    'swift-actions/setup-swift@v2.0.0':
-        ref: 'v2.0.0'
-        commit: 'sha1-e1dca7c4a36344146bbc2803f0d538462477bb37'
+    'swift-actions/setup-swift@v2.4.0':
+        ref: 'v2.4.0'
+        commit: 'sha1-7ca6abe6b3b0e8b5421b88be48feee39cbf52c6a'
         owner_id: 95356769
         repo_id: 206653632
