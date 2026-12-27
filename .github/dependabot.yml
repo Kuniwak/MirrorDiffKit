@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # Dependabot also updates .github/workflows/actions.lock in the same pull request.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    # Avoid releases that are too new, because compromised ones are often found within a few days.
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns:
+          - '*'
