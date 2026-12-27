@@ -12,7 +12,6 @@ workflows:
         - 'actions/upload-artifact@v4.3.3'
         - 'dcarbone/install-jq-action@v2.1.0'
         - 'mikepenz/action-junit-report@v4.2.1'
-        - 'swift-actions/setup-swift@v2.0.0'
 dependencies:
     'actions/cache@v4.3.0':
         ref: 'v4.3.0'
@@ -44,8 +43,3 @@ dependencies:
         commit: 'sha1-89a03f6ba8c0a9fd238e82c075ffb34b86e40291'
         owner_id: 48765237
         repo_id: 385059686
-    'swift-actions/setup-swift@v2.0.0':
-        ref: 'v2.0.0'
-        commit: 'sha1-e1dca7c4a36344146bbc2803f0d538462477bb37'
-        owner_id: 95356769
-        repo_id: 206653632
