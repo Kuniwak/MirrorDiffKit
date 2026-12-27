@@ -7,16 +7,16 @@ workflows:
         - 'actions/checkout@v4.1.6'
         - 'reviewdog/action-actionlint@v1.46.0'
     '.github/workflows/test.yml':
-        - 'actions/cache@v4.0.2'
+        - 'actions/cache@v4.3.0'
         - 'actions/checkout@v4.1.6'
         - 'actions/upload-artifact@v4.3.3'
         - 'dcarbone/install-jq-action@v2.1.0'
         - 'mikepenz/action-junit-report@v4.2.1'
         - 'swift-actions/setup-swift@v2.0.0'
 dependencies:
-    'actions/cache@v4.0.2':
-        ref: 'v4.0.2'
-        commit: 'sha1-0c45773b623bea8c8e75f6c82b208c3cf94ea4f9'
+    'actions/cache@v4.3.0':
+        ref: 'v4.3.0'
+        commit: 'sha1-0057852bfaa89a56745cba8c7296529d2fc39830'
         owner_id: 44036562
         repo_id: 215566462
     'actions/checkout@v4.1.6':
