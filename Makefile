@@ -25,22 +25,22 @@ test-macOS:
 .PHONY: test-iOS
 test-iOS: Logs build/reports
 	# ====== Test on iOS ======
-	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "iOS-17-" "iPhone " "Logs/xcodebuild-test-iOS.log" "build/reports/junit-iOS.xml"
+	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "iOS-" "iPhone " "Logs/xcodebuild-test-iOS.log" "build/reports/junit-iOS.xml"
 
 .PHONY: test-watchOS
 test-watchOS: Logs build/reports
 	# ====== Test on watchOS ======
-	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "watchOS-10-" "Apple Watch " "Logs/xcodebuild-test-watchOS.log" "build/reports/junit-watchOS.xml"
+	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "watchOS-" "Apple Watch " "Logs/xcodebuild-test-watchOS.log" "build/reports/junit-watchOS.xml"
 
 .PHONY: test-tvOS
 test-tvOS: Logs build/reports
 	# ====== Test on tvOS ======
-	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "tvOS-17-" "Apple TV " "Logs/xcodebuild-test-tvOS.log" "build/reports/junit-tvOS.xml"
+	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "tvOS-" "Apple TV " "Logs/xcodebuild-test-tvOS.log" "build/reports/junit-tvOS.xml"
 
 .PHONY: test-visionOS
 test-visionOS: Logs build/reports
 	# ====== Test on visionOS ======
-	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "xrOS-1-" "Apple Vision Pro" "Logs/xcodebuild-test-visionOS.log" "build/reports/junit-visionOS.xml"
+	"${XCODEBUILD_SCRIPTS_PATH}/test" "${SCHEME}" "xrOS-" "Apple Vision Pro" "Logs/xcodebuild-test-visionOS.log" "build/reports/junit-visionOS.xml"
 
 .PHONY: clean
 clean:

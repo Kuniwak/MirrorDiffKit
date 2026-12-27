@@ -118,7 +118,7 @@ func transformMirror(of x: Any) -> Diffable {
                 // the original type if x is a CustomReflectable.
                 return .anyClass(type: .type(of: x), entries: entries)
 
-            @unknown default:
+            default:
                 return .unrecognizable(debugInfo: "reason=UNKNOWN_DISPLAY_STYLE, displayStyle=`\(displayStyle)`, description=`\(x)`")
             }
         }

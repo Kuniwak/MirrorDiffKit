@@ -1,6 +1,6 @@
 /// Since Swift 3.1, enums become labeled tuple such as (key: K, value: V).
 /// But before Swift 3.1, enums become not labeled tuple such as (K, V).
-public enum TupleRepresentation {
+public enum TupleRepresentation: Sendable {
     /// For example, (key: K, value: V) becomes ["key": K, "value" V] and
     /// an associated tuple of .something(associated: K) becomes ["associated": K].
     /// This is Swift >= 4.2.
